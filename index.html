@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jadwal KBM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--navbar-->
+  <nav class="navbar navbar-dark navbar-grad shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="images/logo.png" alt="Logo" width="30" height="24" class="brand-logo">
+        <span class="brand-text">PROJECT UJIAN LSP</span>
+      </a>
+    </div>
+  </nav>
+
+  <!--header atas tabel (box)-->
+  <main class="container py-4 py-md-5">
+    <section class="table-header-card mb-3">
+      <div class="gradient-line"></div>
+        <div class="th-body">
+          <div>
+            <h6 class="th-title">JADWAL KBM XII TJKT 2</h6>
+            <div class="th-sub"> SEMESTER GENAP • TAHUN AJARAN 2025/2026</div>
+          </div>
+          
+          <span class=" th-badge">ONLINE</span>
+        </div>
+      </div>
+    </section>
+    
+    <!--box besar tabel jadwal-->
+    <section class="glass-box">
+      
+      <ul class="nav nav-pills jadwal-tabs mb-3" id="hariTabs" role="tablist">
+
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active tab-senin" id="tab-senin" data-bs-toggle
+          ="tab" data-bs-target="#pane-senin" type="button" role="tab" aria-controls=
+          "pane-senin" aria-selected="true">SENIN</button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button class="nav-link tab-selasa" id="tab-selasa" data-bs-toggle
+          ="tab" data-bs-target="#pane-selasa" type="button" role="tab" aria-controls=
+          "pane-selasa" aria-selected="false">SELASA</button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button class="nav-link tab-rabu" id="tab-rabu" data-bs-toggle
+          ="tab" data-bs-target="#pane-rabu" type="button" role="tab" aria-controls=
+          "pane-rabu" aria-selected="false">RABU</button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button class="nav-link tab-kamis" id="tab-kamis" data-bs-toggle
+          ="tab" data-bs-target="#pane-kamis" type="button" role="tab" aria-controls=
+          "pane-kamis" aria-selected="false">KAMIS</button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button class="nav-link tab-jumat" id="tab-jumat" data-bs-toggle
+          ="tab" data-bs-target="#pane-jumat" type="button" role="tab" aria-controls=
+          "pane-jumat" aria-selected="false">JUMAT</button>
+        </li>
+      </ul> 
+
+      <div class="tab-content jadwal-tabcontent" id="hariTabsContent">
+
+        <!--hari senin-->
+        <div class="tab-pane fade show active" id="pane-senin" role="tabpanel" aria-labelledby="tab-senin" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-bordered align-middle mb-0 jadwal-table">
+              <thead class="table-light">
+                <tr>
+                  <th style="width: 90px;">JAM</th>
+                  <th style="width: 220px;">WAKTU</th>
+                  <th>Guru &amp; Mapel</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-center fw-bold">1</td>
+                  <td class="tt">07:15-9:15  10:05-10:45</td>
+                  <td class="td-guru">
+                    <div class="d-flex flex-column align-items-center 
+                    justify-content-center gap-2 py-3 px-2">
+                      <div class="fw-bold mb-1">PEMOGRAMAN WEB</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-1 px-3 py-2">RIWELDO H. SAYUNA, S.T</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="SENIN"
+                        data-jam="07:15-9:15  10:05-10:45"
+                        data-mapel="PEMROGRAMAN WEB"
+                          data-guru="RIWELDO H. SAYUNA, S.T">
+                      <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 2-->
+                <tr>
+                  <td class="text-center fw-bold">2</td>
+                  <td class="tt">10:45-12:05  12:35-15:15</td>
+                  <td class="td-guru">
+                    <div class="d-flex flex-column align-items-center justify-content-center gap-2 py-3 px-2">
+                      <div class="fw-bold mb-1">KONSENTRASI KEJURUAN TKJ</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-1 px-3 py-2">PETRUS PERAVIN ATASOGE, S.Kom</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="SENIN"
+                        data-jam="10:45-12:05  12:35-15:15"
+                        data-mapel="KONSENTRASI KEJURUAN TKJ"
+                        data-guru="PETRUS PERAVIN ATASOGE, S.Kom">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!--hari selasa-->
+        <div class="tab-pane fade" id="pane-selasa" role="tabpanel" aria-labelledby="tab-selasa" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle mb-0 jadwal-table">
+              <thead class="table-light">
+                <tr>
+                  <th class="col-jam text-center">JAM</th>
+                  <th class="col-waktu">WAKTU</th>
+                  <th>Guru &amp; Mapel</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">1</td>
+                  <td class="text-nowrap">07:15-9:15  10:05-10:45</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">PPKN</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">M. SESILIA LINA KEBAN, S.Pd</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="selasa--"
+                        data-jam="07:15-08:35"
+                        data-mapel="PPKN"
+                        data-guru="M. SESILIA LINA KEBAN, S.Pd">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 2-->
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">2</td>
+                  <td class="text-nowrap">08:35-09:15  10:05-11:25</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">MATEMATIKA</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">KAROLUS PI, S.Pd</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="selasa"
+                        data-jam="08:35-9:15  10:05-11:25"
+                        data-mapel="MATEMATIKA"
+                        data-guru="KAROLUS PI, S.Pd">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 3-->
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">3</td>
+                  <td class="text-nowrap">11:25-12:05  12:35-15:15</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">KONSENTRASI KEJURUAN TKJ</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">PETRUS PERAVIN ATASOGE, S.Kom</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="selasa"
+                        data-jam="11:25-12:05  12:35-15:15"
+                        data-mapel="KONSENTRASI KEJURUAN TKJ"
+                        data-guru="PETRUS PERAVIN ATASOGE, S.Kom">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!--hari rabu-->
+        <div class="tab-pane fade" id="pane-rabu" role="tabpanel" aria-labelledby="tab-rabu" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle mb-0 jadwal-table">
+              <thead class="table-light">
+                <tr>
+                  <th class="col-jam text-center">JAM</th>
+                  <th class="col-waktu">WAKTU</th>
+                  <th>Guru &amp; Mapel</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">1</td>
+                  <td class="text-nowrap">07:15-9:15  10:05-11:25</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">KONSENTRASI KEJURUAN TKJ</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">PETRUS PERAVIN ATASOGE, S.Kom</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="rabu"
+                        data-jam="07:15-9:15  10:05-11:25"
+                        data-mapel="KONSENTRASI KEJURUAN TKJ"
+                        data-guru="PETRUS PERAVIN ATASOGE, S.Kom">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 2-->
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">2</td>
+                  <td class="text-nowrap">11:25-12:05  12:35-15:15</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">KREATIFITAS, INOVASI & KEWIRAUSAHAAN</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">FRENGKI LESIANGI, S.ST., M.Par</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="rabu"
+                        data-jam="11:25-12:05  12:35-15:15"
+                        data-mapel="KREATIFITAS, INOVASI & KEWIRAUSAHAAN"
+                        data-guru="FRENGKI LESIANGI, S.ST., M.Par">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!--hari kamis-->
+        <div class="tab-pane fade" id="pane-kamis" role="tabpanel" aria-labelledby="tab-kamis" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle mb-0 jadwal-table">
+              <thead class="table-light">
+                <tr>
+                  <th class="col-jam text-center">JAM</th>
+                  <th class="col-waktu">WAKTU</th>
+                  <th>Guru &amp; Mapel</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">1</td>
+                  <td class="text-nowrap">07:15-09:15  10:05-10:45</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">BAHASA INGGRIS</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">MARGARETHA BIRE, S.Pd</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="kamis"
+                        data-jam="07:15-09:15  10:05-10:45"
+                        data-mapel="BAHASA INGGRIS"
+                        data-guru="MARGARETHA BIRE, S.Pd">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 2-->
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">2</td>
+                  <td class="text-nowrap">10:45-12:05  12:35-13:15</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">PENDIDIKAN AGAMA & BUDI PEKERTI</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">NORLINA MIRA MANGNGI, S.Pd M.Pd.K</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="kamis"
+                        data-jam="10:45-12:05  12:35-13:15"
+                        data-mapel="PENDIDIKAN AGAMA & BUDI PEKERTI"
+                        data-guru="NORLINA MIRA MANGNGI, S.Pd M.Pd.K">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+
+                <!--row 3-->
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">3</td>
+                  <td class="text-nowrap">13:15-15:15</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">BAHASA INDONESIA</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">RICO ANGGIH UTOMO, S.Pd</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="kamis"
+                        data-jam="13:15-15:15"
+                        data-mapel="BAHASA INDONESIA"
+                        data-guru="RICO ANGGIH UTOMO, S.Pd">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table> 
+          </div>
+        </div>
+
+        <!--hari jumat-->
+        <div class="tab-pane fade" id="pane-jumat" role="tabpanel" aria-labelledby="tab-jumat" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle mb-0 jadwal-table">
+              <thead class="table-light">
+                <tr>
+                  <th class="col-jam text-center">JAM</th>
+                  <th class="col-waktu">WAKTU</th>
+                  <th>Guru &amp; Mapel</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="text-center fw-bold text-nowrap">1</td>
+                  <td class="text-nowrap">07:15-9:15  10:05-12:05</td>
+                  <td class="td-guru">
+                    <div class="guru-card">
+                      <div class="fw-bold mb-2 text-center">KONSENTRASI KEJURUAN TKJ</div>
+                      <img src="images/logo.png" class="img-thumbnail guru-img" alt="guru">
+                      <div class="guru-name mt-2">PETRUS PERAVIN ATASOGE, S.Kom</div>
+                      <a href="#" class="btn btn-success btn-sm mt-2 btn-wa d-inline-flex align-items-center gap-2"
+                        data-wa="087765190233"
+                        data-hari="jumat"
+                        data-jam="07:15-9:15  10:05-12:05"
+                        data-mapel="KONSENTRASI KEJURUAN TKJ"
+                        data-guru="PETRUS PERAVIN ATASOGE, S.Kom">
+                        <i class="bi bi-whatsapp"></i>HUBUNGI
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--footer-->
+  <footer class="footer-neon footer-fixed">
+    <div class="container container py-2 d-flex flex-column flex-md-row align-items-center justify-content-between text-white">
+      <div class="d-flex align-items-center gap-2">
+        <img src="images/logo.png" alt="logo" width="26" height="26">
+        <small>PROJECT UJIAN LSP</small>
+      </div>
+
+      <small class="mt-1 mt-md-0">@ <span id="year"></span>• LSP SMKN 1 Kupang</small>
+    <div class="footer-right">@2026 - ALL XII TJKT 2</div>
+  </footer>
+
+  <!--javascript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+  // (1) Template pesan WhatsApp
+  function buildWAMessage(data) {
+    return (
+      "Salam sejahtera.\n\n" +
+      "Info KBM Kelas XI TJKT 2:\n" +
+      "Hari: " + data.hari + "\n" +
+      "Jam ke-" + data.jam + " (" + data.waktu + ")\n" +
+      "Mapel: " + data.mapel + "\n" +
+      "Guru: " + data.guru + "\n\n" +
+      "Terima kasih."
+    );
+  }
+
+  // (2) Aktifkan semua tombol WhatsApp
+  function initWALinks() {
+    const buttons = document.querySelectorAll('.btn-wa');
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        const nomor = this.dataset.wa;
+        if (!nomor) {
+          console.warn('Nomor WA belum diisi di data-wa');
+          return;
+        }
+
+        const data = {
+          hari: this.dataset.hari || "-",
+          jam: this.dataset.jam || "-",
+          waktu: this.dataset.waktu || "-",
+          mapel: this.dataset.mapel || "-",
+          guru: this.dataset.guru || "-"
+        };
+
+        const message = buildWAMessage(data);
+        const url = "https://wa.me/" + nomor + "?text=" + encodeURIComponent(message);
+
+        window.open(url, '_blank', 'noopener');
+      });
+    });
+  }
+
+  // (3) Saat halaman siap
+  document.addEventListener('DOMContentLoaded', function () {
+    // Tahun otomatis di footer
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // Aktifkan tombol WA
+    initWALinks();
+  });
+</script>
+
+</body>
+</html>

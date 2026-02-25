@@ -1,0 +1,201 @@
+html, body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, table{
+    max-width: 100%;
+}
+
+:root{
+    --footer-h: 64px
+}
+
+body{
+    background: #E7E0E0;
+    font-family: 'inter', system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    padding-bottom: calc(var(--footer-h) + env (safe-area-inset-bottom));
+}
+
+.navbar-grad{
+    background: #2F65C2;
+}
+
+.brand-logo{
+    width: clamp (26px, 6vw, 40px);
+    height: auto;
+}
+
+.brand-text{
+    font-family: 'orbitron', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: rgb(255, 255, 255);
+}
+
+.table-header-card{
+    background: #f7f7f7;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(139, 149, 197, 0.795),
+                0 12px 32px #acbfe0;
+}
+
+.gradient-line{
+    height: 6px;
+    background: linear-gradient(90deg, #526fee, #8099c5);
+}
+
+.th-body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+}
+
+.th-title{
+    margin: 0;
+    font-family: 'poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #858383;
+}
+
+.th-sub{
+    font-size: 13px;
+    color: #afacacbb;
+}
+
+.th-badge{
+    background: linear-gradient(90deg, #526fee, #8099c5);
+    color: #fff;
+    font-family: 'poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    box-shadow: 0 8px 24px rgba(139, 149, 197, 0.795),
+                0 12px 32px #acbfe0;
+}
+
+.glass-box{
+    background: rgb(247, 247, 247);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.jadwal-tabs{
+    gap: 10px;
+}
+
+.jadwal-tabs .nav-link{
+    font-weight: 800;
+}
+
+.jadwal-tabs .tab-senin.active{
+    background: #2F65C2 !important; color: #fff !important;
+}
+.jadwal-tabs .tab-selasa.active{
+    background: #2F65C2 !important; color: #fff !important;
+}
+.jadwal-tabs .tab-rabu.active{
+    background: #2F65C2 !important; color: #fff !important;
+}
+.jadwal-tabs .tab-kamis.active{
+    background: #2F65C2 !important; color: #fff !important;
+}
+.jadwal-tabs .tab-jumat.active{
+    background: #2F65C2 !important; color: #fff !important;
+}
+
+.jadwal-tabcontent{
+    border: 1px solid rgba(243, 238, 238, 0.39);
+    border-radius: 14px;
+    overflow: hidden;
+    background: rgba(196, 193, 193, 0.55);
+}
+
+.table-responsive{
+    -webkit-overflow-scrolling: touch;
+}
+
+.col-jam{ width: 70px;}
+.col-waktu{ width: 170px;}
+.td-guru{
+    text-align: center;
+    vertical-align: middle;
+}
+.guru-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 10px;
+    max-width: 100%;
+}
+.guru-img{
+    width: clamp(64px, 22vw, 90px);
+    height: clamp(82px, 28vw, 110px);
+    object-fit: cover;
+    border-radius: 10px;
+}
+.guru-name{
+    background: #2F65C2;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(71, 102, 187, 0.76);
+    text-decoration: none;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+.footer-fixed{
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+}
+.footer-neon{
+    background: #2F65C2;
+    border-top: 2px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.35);
+    min-height: var(--footer-h);
+}
+
+@media (max-width: 576px) {
+    .th-body{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .glass-box{
+        padding: 12px;
+    }
+
+    .jadwal-tabs{
+        gap: 6px;
+    }
+
+    .jadwal-tabs .nav-link{
+        padding: 8px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    table{
+        font-size: 12px;
+    }
+
+    th, td{
+        padding: 10px 8px;
+    }
+
+    .col-jam{width: 56px;}
+    .col-waktu{width: 130px;}
+}
